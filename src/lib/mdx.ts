@@ -4,7 +4,6 @@ import matter from 'gray-matter';
 import readingTime from 'reading-time';
 
 const postsDirectory = path.join(process.cwd(), 'content/blog');
-const storiesDirectory = path.join(process.cwd(), 'content/stories');
 
 export interface Post {
   slug: string;
@@ -161,37 +160,6 @@ export function getAllTags(locale: string = 'vi'): string[] {
 
   posts.forEach((post) => {
     post.tags.forEach((tag) => tags.add(tag));
-  });
-
-  return Array.from(tags);
-}
-
-// ── Stories exports ──
-
-export function getStorySlugs(): string[] {
-  return getContentSlugs(storiesDirectory);
-}
-
-export function getStoryBySlug(slug: string, locale: string = 'vi'): Post | null {
-  return getContentBySlug(storiesDirectory, slug, locale);
-}
-
-export function getAllStories(locale: string = 'vi'): PostMeta[] {
-  return getAllContent(storiesDirectory, locale);
-}
-
-export function getStoriesByTag(tag: string, locale: string = 'vi'): PostMeta[] {
-  return getAllStories(locale).filter((post) =>
-    post.tags.map((t) => t.toLowerCase()).includes(tag.toLowerCase())
-  );
-}
-
-export function getAllStoryTags(locale: string = 'vi'): string[] {
-  const stories = getAllStories(locale);
-  const tags = new Set<string>();
-
-  stories.forEach((story) => {
-    story.tags.forEach((tag) => tags.add(tag));
   });
 
   return Array.from(tags);

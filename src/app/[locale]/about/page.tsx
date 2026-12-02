@@ -127,8 +127,8 @@ export default function AboutPage() {
                   I believe great engineering starts with understanding the customer — every
                   system I build is driven by end-user experience and real business impact.
                   <br /><br />
-                  Currently, I lead a team of 20 across Bank Linkage, Bank Transfer 247 and
-                  eKYC systems. In parallel, I&apos;m diving deep into AI Agents — from reasoning
+                  Currently, I lead a 20-person engineering team responsible for the Bank Linkage,
+                  Bank Transfer 247 and eKYC systems. In parallel, I&apos;m diving deep into AI Agents — from reasoning
                   patterns (ReAct, Planning), RAG techniques, to Multi-Agent orchestration —
                   bringing AI into production to solve real-world problems.
                 </>
